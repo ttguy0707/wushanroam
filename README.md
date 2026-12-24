@@ -116,6 +116,18 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\WushanRoam-Setup-x64.exe
 
 项目以学习为目的发布，不出售安装包。请勿冒充校方发布、以官方名义宣传或将本作品打包售卖。公开下载不意味着获得校徽、商标、字体及其他第三方内容的使用授权。各项素材按其原有许可使用，以下学习用途说明不改变开放许可已授予的权利。
 
+### 地图与实景核对
+
+| 参考来源 | 核对内容 |
+| --- | --- |
+| [高德地图](https://www.amap.com/) · 3D 地图与卫星影像 | 对照建筑位置、朝向、道路走向和相邻地块的布局 |
+| [哔哩哔哩（bilibili）](https://www.bilibili.com/) · 校园航拍、校巴第一视角与校园 Vlog | 沿行进路线核对坡道起伏、路口衔接、校门通道和沿途绿化 |
+| [小红书](https://www.xiaohongshu.com/) · 校园实拍照片与视频 | 近距离核对建筑立面、出入口、题字、围栏和街边设施 |
+
+感谢记录校园日常的拍摄者和分享者。不同年份的实拍可能呈现不同的布置，场景尽量采用平日状态。上方图集均为游戏实机截图。
+
+### 地图数据、模型与其他素材
+
 | 来源 | 使用范围与处理 |
 | --- | --- |
 | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) | 道路、围墙与建筑轮廓，裁切并调整局部步道，派生数据沿用 ODbL |
